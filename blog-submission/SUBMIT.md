@@ -6,8 +6,8 @@ so they can be copied straight into a fork of it.
 
 | File | Goes to |
 | --- | --- |
-| `_posts/2026-11-01-testing-opensearch-prometheus-integration.md` | the post |
-| `assets/media/blog-images/2026-11-01-testing-opensearch-prometheus-integration/` | its 8 images |
+| `_posts/2026-12-20-testing-opensearch-prometheus-integration.md` | the post |
+| `assets/media/blog-images/2026-12-20-testing-opensearch-prometheus-integration/` | its 8 images |
 | `_community_members/mohiadeen-ameer.md` | your author profile |
 | `assets/media/community/members/mohiadeen-ameer.jpg` | **you add this**: a square photo of yourself |
 

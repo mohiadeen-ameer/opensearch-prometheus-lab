@@ -98,8 +98,15 @@ curl -s -X POST localhost:9200/_plugins/_directquery/_query/lab_prometheus -H 'C
 
 ## Versions tested
 
-OpenSearch 3.9.0, OpenSearch Dashboards 3.9.0, Data Prepper 2.16.0, Prometheus 3.15.1, Alertmanager 0.34.2,
+OpenSearch 3.10.1, OpenSearch Dashboards 3.10.0, Data Prepper 2.17.1, Prometheus 3.15.1, Alertmanager 0.34.2,
 OpenTelemetry Collector Contrib 0.164.0, Go 1.27, OpenTelemetry Go 1.47.0.
+The blog post screenshots were taken on OpenSearch and OpenSearch Dashboards 3.9.0 with Data Prepper 2.16.0;
+the same steps and the security test give the same results on the versions above.
 
 Security is disabled and everything is single-node. This is a lab, not a production template.
+
+The data source encryption key (`plugins.query.datasources.encryption.masterkey`) defaults to a fixed,
+public value so the lab starts with no setup. Never reuse it. To use your own, set
+`DATASOURCE_MASTER_KEY` before `docker compose up` (for example `export DATASOURCE_MASTER_KEY=$(openssl rand -hex 12)`),
+and keep real keys out of source control.
 For a full deployment, see the official [OpenSearch Observability Stack](https://github.com/opensearch-project/observability-stack).

@@ -5,13 +5,13 @@ name: prom-lab-security
 
 services:
   opensearch-secure:
-    image: opensearchproject/opensearch:3.9.0
+    image: opensearchproject/opensearch:3.10.1
     container_name: opensearch-secure
     environment:
       - discovery.type=single-node
       - OPENSEARCH_JAVA_OPTS=-Xms512m -Xmx512m
       - OPENSEARCH_INITIAL_ADMIN_PASSWORD=Lab_Test_Pass_123!
-      - plugins.query.datasources.encryption.masterkey=0123456789abcdefABCDEFgh
+      - plugins.query.datasources.encryption.masterkey=${DATASOURCE_MASTER_KEY:-0123456789abcdefABCDEFgh}  # lab-only default; generate your own key elsewhere
     ports:
       - "9201:9200"
     networks: [lab]
