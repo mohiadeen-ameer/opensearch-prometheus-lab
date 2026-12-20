@@ -3,7 +3,7 @@
 A small, reproducible lab for testing OpenSearch's native Prometheus integration (OpenSearch 3.7+). Logs and traces
 are stored in OpenSearch, metrics are stored in Prometheus, and OpenSearch Dashboards queries all three from one UI.
 
-The write-up of what I found is the blog post in **[blog-submission/](blog-submission/_posts/2026-11-01-testing-opensearch-prometheus-integration.md)**, formatted for opensearch.org (see [SUBMIT.md](blog-submission/SUBMIT.md)).
+The write-up of what I found is the blog post in **[blog-submission/](blog-submission/_posts/2026-12-20-testing-opensearch-prometheus-integration.md)**, formatted for opensearch.org (see [SUBMIT.md](blog-submission/SUBMIT.md)).
 
 ```mermaid
 flowchart LR
